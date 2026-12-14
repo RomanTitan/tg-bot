@@ -289,7 +289,6 @@ async def cmd_start(message: Message, state: FSMContext):
 
     await message.answer(text, reply_markup=kb.as_markup())
 
-
 @router.message(Command('id'))
 async def cmd_id(message: Message):
     await bot.send_message(chat_id=str(message.from_user.id), text=str(message.chat.id))

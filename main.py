@@ -18,6 +18,7 @@ BOT_TOKEN = os.getenv("TOKEN")
 bot = Bot(token=BOT_TOKEN,default_properties=DefaultBotProperties(parse_mode=ParseMode.HTML))
 dp = Dispatcher()
 
+
 async def check_birthdays_today():
     today = datetime.now(ZoneInfo("Europe/Moscow")).date()
     db = sqlite3.connect('/data/server.db')
